@@ -222,6 +222,10 @@ All files use standard `.xlsx` or `.txt` encoding, making them universally compa
 - **Eudic (欧路词典)**: Go to **Vocabulary Book** -> **Manage** -> **Import Words**, and select the `.xlsx` file directly.
 - **Youdao / Shanbay**: Export the word column to a single `.txt` file (one word per line) and import via the desktop client to sync seamlessly across mobile devices.
 
+### 🎬 Contextual Video & Spoken Register Verification
+
+- **XO English** ([IELTS & Spoken Register Clip Finder](https://www.xoenglish.com/zh-hans/tools/ielts-speaking-idioms/)): Free, no-login audiovisual corpus indexing 4,941,945 timestamped lines across 29 TV series, 518 films, 6,523 TED Talks, and 1,197 classic books—verify real actor pronunciation, connected speech, and spoken-vs-academic frequency before adding idioms to your IELTS/TOEFL decks.
+
 ---
 
 ## 📋 Data Schema & Standardization
